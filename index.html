@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resistor colour code</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>RESISTOR COLOUR CODE</b></header>
+<div class="w">
+<div class="f"><button id="m0" class="on">Colour to value</button><button id="m1">Value to colour</button><button id="th">Light / dark</button>
+<label>Bands <select id="n"><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label></div>
+<div class="pn"><svg id="res" viewBox="60 0 480 130" role="group" aria-label="Resistor bands"></svg><div id="pick"><p id="prog" role="status"></p><div class="f" id="tabs"></div><p id="lab"></p><div class="f" id="pal"></div></div></div>
+<div class="f" id="dec"><button id="calc">Calculate resistance</button></div>
+<div class="f" id="rev" hidden><input id="v" type="number" min="0" step="any" placeholder="Value" aria-label="Resistance"><select id="u" aria-label="Unit"><option value="1">Ω</option><option value="1e3" selected>kΩ</option><option value="1e6">MΩ</option><option value="1e9">GΩ</option></select>
+<select id="t" aria-label="Tolerance"></select><select id="k" aria-label="Temperature coefficient" hidden></select><button id="gen">Show colour code</button></div>
+<div class="f"><button id="rs">Reset</button><button id="cp" disabled>Copy result</button><span id="st" role="status"></span></div>
+<div class="pn" id="out" aria-live="polite"></div></div>
+<script src="resistor-engine.js"></script>
+<script src="app.js"></script>
+</body></html>

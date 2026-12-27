@@ -1,0 +1,11 @@
+:root{--pn:#242826;--ln:#3d4440;--tx:#e8e4d8;--gr:#6fcf8a;--am:#e0b84a}
+*{box-sizing:border-box}body{margin:0;color:var(--tx);background:#1b1d1c;font-family:system-ui,sans-serif}
+header{padding:12px;text-align:center;color:var(--gr)}
+button,select,input{background:#151716;color:var(--tx);border:1px solid var(--ln);padding:6px 10px;font:inherit;border-radius:2px}
+button{cursor:pointer}button.on{border-color:var(--gr);color:var(--gr)}button:disabled{opacity:.5}
+.pn{background:var(--pn);border:1px solid var(--ln);padding:10px}
+body.light{--pn:#fff;--ln:#c5ccc6;--tx:#1c211e;--gr:#17713a;--am:#80600c;background:#eef1ee}
+.light header,.light button,.light select,.light input{background:#fff}
+.w{max-width:760px;margin:auto;padding:12px;display:grid;gap:10px}.f{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+svg{width:100%}g[data-i]{cursor:pointer}g[data-i] rect{transition:fill .2s}g[data-i]:hover rect{filter:brightness(1.25)}g[data-i]:focus{outline:none}g[data-i]:focus rect{stroke:#39d98a;stroke-width:4}button:hover:not(:disabled){border-color:var(--gr)}:focus-visible{outline:2px solid var(--am)}@media(max-width:480px){.w{padding:6px}button,select,input{min-height:40px}}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid #888;margin-right:5px;vertical-align:-2px}#out b{font-size:28px;color:var(--gr);display:block}[hidden]{display:none!important}

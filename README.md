@@ -7,6 +7,8 @@ A browser tool that converts resistor colour bands to a value, and a value back 
 - Resistance, tolerance range and temperature coefficient
 - Value to colour code, with the nearest standard value
 - Clickable resistor drawing with keyboard control
+- Series and parallel resistance
+- Ohm's law and power
 - Light and dark themes
 
 ## Run
@@ -15,7 +17,7 @@ Download the repository and open `index.html` in a browser. Nothing to install.
 ## Test
 With Node.js installed:
 
-    node --test resistor.test.js
+    node --test
 
 ## Files
 | File | Purpose |
@@ -24,7 +26,8 @@ With Node.js installed:
 | `style.css` | Styling |
 | `app.js` | Interface |
 | `resistor-engine.js` | Calculations |
-| `resistor.test.js` | Tests |
+| `calc-engine.js`, `calc.js` | Series, parallel and Ohm's law |
+| `resistor.test.js`, `calc.test.js` | Tests |
 
 ## Limitations
 - Zero-ohm links and a black first band are not supported.

@@ -9,6 +9,11 @@
 <select id="t" aria-label="Tolerance"></select><select id="k" aria-label="Temperature coefficient" hidden></select><button id="gen">Show colour code</button></div>
 <div class="f"><button id="rs">Reset</button><button id="cp" disabled>Copy result</button><span id="st" role="status"></span></div>
 <div class="pn" id="out" aria-live="polite"></div></div>
+<div class="w">
+<div class="pn f"><b style="width:100%">Series and parallel</b><input id="list" placeholder="e.g. 220, 4.7k, 1M" aria-label="Resistor values, separated by commas"><button id="ser">Series</button><button id="par">Parallel</button><p id="spo" role="status" style="width:100%"></p></div>
+<div class="pn f"><b style="width:100%">Ohm's law: fill in any two</b><input id="ov" placeholder="Voltage (V)" aria-label="Voltage in volts"><input id="oi" placeholder="Current (A), e.g. 20m" aria-label="Current in amps"><input id="or" placeholder="Resistance (Ω)" aria-label="Resistance in ohms"><button id="solve">Solve</button><button id="clr">Clear</button><p id="ohmo" role="status" style="width:100%"></p></div></div>
 <script src="resistor-engine.js"></script>
 <script src="app.js"></script>
+<script src="calc-engine.js"></script>
+<script src="calc.js"></script>
 </body></html>
